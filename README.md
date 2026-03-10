@@ -82,6 +82,4 @@ furrow-vite/
 
 ## Credits
 
-Original design by [Aditya Yaduvanshi](https://github.com/adityayaduvanshi/awwwards-website-1)
-
 Converted to Vite + React project.
